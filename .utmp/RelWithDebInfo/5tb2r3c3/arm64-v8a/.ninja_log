@@ -1,0 +1,23 @@
+# ninja log v5
+107	2985	7850727921548287	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	4eacf8242ca746e
+88	3026	7850727922014686	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	92a562645a6213f1
+126	3452	7850727926276962	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5ba5b4aae3114c80
+51	2996	7850727921674834	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	21708d2800be35a7
+1176	1637	7850727908039499	C:/Users/Sahil Bhati/Desktop/CSharp/Cube Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5tb2r3c3/obj/arm64-v8a/libswappywrapper.so	bec599a5974b9235
+98	3035	7850727922093762	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cec404c05157cd08
+77	3107	7850727922846208	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	24f265de23221041
+116	3307	7850727924871453	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8ece405722bd9c2c
+3452	3563	7850727927440004	C:/Users/Sahil Bhati/Desktop/CSharp/Cube Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5tb2r3c3/obj/arm64-v8a/libgame.so	ad6272e94963cb4f
+135	1175	7850727903508143	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	c925768141772e81
+70	3394	7850727925724567	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e8e055e5bfdac5a9
+121	832	7888759718569800	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	c925768141772e81
+833	1386	7888759723660211	C:/Users/Sahil Bhati/Desktop/CSharp/Cube Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5tb2r3c3/obj/arm64-v8a/libswappywrapper.so	bec599a5974b9235
+34	2907	7888759739227955	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	21708d2800be35a7
+80	2915	7888759739383174	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	4eacf8242ca746e
+45	2968	7888759739842304	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	92a562645a6213f1
+67	2984	7888759740019799	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	cec404c05157cd08
+54	3120	7888759741462518	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	24f265de23221041
+106	3353	7888759743784678	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5ba5b4aae3114c80
+92	3437	7888759744661856	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	8ece405722bd9c2c
+24	3570	7888759745935748	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	e8e055e5bfdac5a9
+3571	3736	7888759747677913	C:/Users/Sahil Bhati/Desktop/CSharp/Cube Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/5tb2r3c3/obj/arm64-v8a/libgame.so	ad6272e94963cb4f
